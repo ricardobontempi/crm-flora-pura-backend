@@ -1,0 +1,1 @@
+# Conteúdo simulado de routers/__init__.py

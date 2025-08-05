@@ -1,0 +1,1 @@
+# Conteúdo simulado de models/__init__.py
